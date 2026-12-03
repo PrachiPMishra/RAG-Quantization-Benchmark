@@ -9,8 +9,8 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from pypdf import PdfReader
 
-from db import get_connection
-from embeddings import chunk_text, embed, to_vector_literal
+from app.db import get_connection
+from app.embeddings import chunk_text, embed, to_vector_literal
 
 OLLAMA_HOST = os.environ.get("OLLAMA_HOST", "http://localhost:11434")
 OLLAMA_URL = f"{OLLAMA_HOST}/api/generate"
